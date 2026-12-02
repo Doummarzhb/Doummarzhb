@@ -18,7 +18,7 @@ Building AI-powered solutions, SaaS platforms, CRM & CMS systems, and scalable d
 
  🍽️ RestauHub
 An intelligent restaurant technology platform designed to simplify operations, automate workflows, and help restaurants grow. AI
-<a href="https://www.restau-hub.com">🌐 Explore RestauHub</a>
+<a href="https://www.restau-hub.com">🌐 RestauHub</a>
 </td>
 <td width="50%" align="center">
 The Next-Gen Architectural Sketch & 3D Extrusion Studio
